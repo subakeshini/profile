@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Profile Manager</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  padding: 30px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;
+  flex: 1 1 200px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+#profiles-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.profile-card {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+}
+
+.profile-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-card h3 {
+  margin: 10px 0 5px;
+}
+
+.profile-card p {
+  font-size: 0.9em;
+  color: #555;
+}
+
+.card-actions {
+  margin-top: 10px;
+}
+
+.card-actions button {
+  margin: 0 5px;
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>User Profile Manager</h1>
+
+    <form id="profile-form">
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="url" id="avatar" placeholder="Avatar Image URL" required>
+      <button type="submit">Save Profile</button>
+    </form>
+
+    <h2>Profiles</h2>
+    <div id="profiles-container"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
